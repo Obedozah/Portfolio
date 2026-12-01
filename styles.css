@@ -1,0 +1,22 @@
+body {
+    font-family: "Nunito", monospace;
+    margin: 0;
+    border-style: solid;
+}
+
+.container {
+    display: flex;
+    margin: 0 auto;
+    max-width: 52rem;
+    border-style: solid;
+}
+
+.nav-name {
+    border-style: solid;
+}
+
+.nav-links {
+    display: flex;
+    border-style: solid;
+    list-style: none;
+}
