@@ -1,22 +1,92 @@
+html {
+    background-color: #fbf3e2;
+}
+
 body {
     font-family: "Nunito", monospace;
-    margin: 0;
-    border-style: solid;
-}
-
-.container {
-    display: flex;
     margin: 0 auto;
-    max-width: 52rem;
-    border-style: solid;
+    padding: 1rem;
+    max-width: 50rem;
+    line-height: 1.6;
+    font-size: 130%;
+    color: rgb(58, 58, 58);
+    text-shadow: 1px 1px 2px rgba(60, 45, 30, 0.15);
 }
 
-.nav-name {
-    border-style: solid;
+a {
+    color: rgb(55, 55, 55);
 }
 
 .nav-links {
     display: flex;
-    border-style: solid;
+    justify-content: center;
     list-style: none;
+    gap: 3rem;
+    padding: 0;
+}
+
+#name, #title, #hobbies, #experience {
+    margin: 0;
+}
+
+#name {
+    font-size: 225%;
+    font-weight: 700;
+}
+
+#title {
+    color: rgb(109, 109, 109);
+}
+
+#hobbies {
+    font-size: 130%;
+    font-weight: 400;
+    margin-top: 1.5rem;
+}
+
+.shortcut {
+    color: rgb(83, 110, 134);
+    font-weight: bold;
+}
+
+#experience {
+    font-size: 150%;
+    font-weight: 700;
+    margin-top: 4rem;
+    margin-bottom: .15rem;
+}
+
+article {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.15rem 2rem;
+}
+
+article + article {
+    margin-top: 1.25rem;
+}
+
+.item-key {
+    color: rgb(111, 111, 111);
+    width: 15rem;
+}
+
+.item-value {
+    flex: 1 1 30rem;
+}
+
+#resume {
+    font-size: 150%;
+    font-weight: 700;
+    margin-top: 4rem;
+    margin-bottom: .15rem;
+}
+
+#resume-preview img {
+    width: 15rem;
+    border: 1px solid rgb(180, 170, 150);
+}
+
+footer {
+    padding-top: 1rem;
 }
