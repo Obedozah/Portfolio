@@ -25,11 +25,11 @@ a {
     padding: 0;
 }
 
-#name, #title, #hobbies, #experience {
+#name, #title, #hobbies, #experience, #projects, #cooking {
     margin: 0;
 }
 
-#name {
+#name, #projects, #cooking {
     font-size: 225%;
     font-weight: 700;
 }
@@ -56,10 +56,16 @@ a {
     margin-bottom: .15rem;
 }
 
-article {
+article, summary {
     display: flex;
     flex-wrap: wrap;
     gap: 0.15rem 2rem;
+}
+
+/* <details> is the only flex item in a project <article>; without this it
+   shrinks to fit its content, so the <summary> row inside it is too narrow */
+details {
+    flex: 1;
 }
 
 article + article {
