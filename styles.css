@@ -62,8 +62,6 @@ article, summary {
     gap: 0.15rem 2rem;
 }
 
-/* <details> is the only flex item in a project <article>; without this it
-   shrinks to fit its content, so the <summary> row inside it is too narrow */
 details {
     flex: 1;
 }
@@ -91,6 +89,15 @@ article + article {
 #resume-preview img {
     width: 10rem;
     border: 1px solid rgb(180, 170, 150);
+}
+
+summary .item-key::before {
+    content: "▶";
+    margin-right: 1rem;
+}
+
+details[open] summary .item-key::before {
+    content: "▼";
 }
 
 footer {
